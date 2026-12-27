@@ -1,6 +1,8 @@
 # OpenNut
 
-**Open-source nutrition data for the universe**
+**An ark for farming knowledge**
+
+Inspired by [Noah’s Ark](https://opennut.org/#ark), we want to preserve what communities need to know to grow food again after a disaster. A jar of seeds can survive a flood. The knowledge of when to plant them, how to care for them and what to save for the next season matters just as much.
 
 Can a family of three turn barren land into a regenerative farm that meets their basic nutritional needs? That’s the first question we want to study in Chiang Mai, Thailand.
 
