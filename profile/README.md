@@ -10,11 +10,14 @@ We plan to document how a family brings land into production and what the harves
 
 We want other families to learn from those records and robotics researchers to understand how growers perform everyday tasks. Over time, we hope to preserve farming knowledge for communities on Earth and for future space missions.
 
-OpenNut is at the proposal stage. We have no published dataset yet. Before collecting or sharing field records, we need to agree on consent, privacy and reuse.
+OpenNut is at the proposal stage. Our [open data library](https://opennut.org/data/) contains the study plan, field record schema and downloadable [public archive](https://opennut.org/data/archive.json). We have no published field observations yet.
 
-## Get involved
+## Volunteer through a pull request
 
-- [Explore the research plan](https://opennut.org/#method) and [possible applications](https://opennut.org/industries/).
-- [Contribute to the website](https://github.com/opennut-ai/opennut/blob/main/CONTRIBUTING.md) or [view the project board](https://github.com/orgs/opennut-ai/projects/1).
-- [Volunteer for the study](https://opennut.org/volunteer/) or [propose support](https://opennut.org/investors/). GitHub submissions are public. Please leave out personal records, recordings and precise locations.
-- [Meet the team](https://opennut.org/team/) and [review project expenses](https://opennut.org/expenses/).
+Everyone here is a volunteer. You can propose an idea without writing code.
+
+1. [Fork the repository](https://github.com/opennut-ai/opennut/fork) and copy the [proposal template](https://github.com/opennut-ai/opennut/blob/main/proposals/template.md) into a new Markdown file under proposals/.
+2. Describe your question, method, evidence and privacy considerations. Keep personal records, raw recordings and exact locations private.
+3. Open a pull request against main in [opennut-ai/opennut](https://github.com/opennut-ai/opennut). See the [step-by-step guide](https://opennut.org/volunteer/).
+
+[Volunteer contributions](https://opennut.org/dashboard/#contributors) · [Public dashboard](https://opennut.org/dashboard/) · [Expenses](https://opennut.org/expenses/) · [Project board](https://github.com/orgs/opennut-ai/projects/1)
