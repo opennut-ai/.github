@@ -14,10 +14,12 @@ OpenNut is at the proposal stage. Our [open data library](https://opennut.org/da
 
 ## Volunteer through a pull request
 
-Everyone here is a volunteer. You can propose an idea without writing code.
+We see OpenNut as God’s project. We are particles in a larger whole, working together for universal harmony. Everyone here is a volunteer. Read our [core values](https://github.com/opennut-ai/opennut/blob/main/VALUES.md) and [contribution guide](https://github.com/opennut-ai/opennut/blob/main/CONTRIBUTING.md). You can propose an idea without writing code.
 
 1. [Fork the repository](https://github.com/opennut-ai/opennut/fork) and copy the [proposal template](https://github.com/opennut-ai/opennut/blob/main/proposals/template.md) into a new Markdown file under proposals/.
 2. Describe your question, method, evidence and privacy considerations. Keep personal records, raw recordings and exact locations private.
 3. Open a pull request against main in [opennut-ai/opennut](https://github.com/opennut-ai/opennut). See the [step-by-step guide](https://opennut.org/volunteer/).
 
 [Volunteer contributions](https://opennut.org/dashboard/#contributors) · [Public dashboard](https://opennut.org/dashboard/) · [Expenses](https://opennut.org/expenses/) · [Project board](https://github.com/orgs/opennut-ai/projects/1)
+
+[Public data on GitHub](https://github.com/opennut-ai/opennut/tree/main/website/data) · [Daily updates](https://github.com/opennut-ai/opennut/actions/workflows/dashboard.yml) · [OpenNut skill](https://github.com/opennut-ai/opennut/blob/main/.agents/skills/opennut/SKILL.md)
